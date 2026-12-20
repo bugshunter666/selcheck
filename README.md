@@ -1,5 +1,7 @@
 # selcheck
 
+[![ci](https://github.com/bugshunter666/selcheck/actions/workflows/ci.yml/badge.svg)](https://github.com/bugshunter666/selcheck/actions/workflows/ci.yml)
+
 Answer one question from a public RPC: **what is actually deployed at this address, and does it contain the function I care about?**
 
 Every security report starts with this question, and the answer is usually taken on trust from a block explorer tab someone had open. `selcheck` answers it from the chain: it computes the selector you mean, looks for it in the runtime bytecode, resolves proxies to their implementation, and exits with a status a script can branch on.
