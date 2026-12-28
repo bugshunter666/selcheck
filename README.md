@@ -14,7 +14,7 @@ It has no dependencies. The keccak-256 it needs is in the package, in Python, be
 pipx install git+https://github.com/bugshunter666/selcheck
 ```
 
-There is no PyPI package; install it from the repository, as above. From a checkout, `pip install .` works the same way.
+Not on PyPI. Install from the repository:
 
 ## Use
 
