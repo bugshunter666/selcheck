@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "selcheck"
-version = "0.1.0"
+version = "0.1.1"
 description = "Check what a deployed contract actually contains: function selectors, event topics, and proxy targets, from a public RPC."
 readme = "README.md"
 requires-python = ">=3.9"
